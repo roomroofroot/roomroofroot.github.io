@@ -1,4 +1,4 @@
-# res(7) | roomroofroot manual
+# RES(7) | ROOMROOFROOT MANUAL
 
 # DESCRIPTION
 <b>resources</b> - stuff that I find useful
@@ -13,36 +13,29 @@
 
 <u><b>MATH RESOURCES AND TEXTBOOKS</b></u>
 
-<b>ladw</b> - Linear Algebra Done Wrong - <i>Sergei Treil</i> -
-<a href="https://sites.google.com/a/brown.edu/sergei-treil-homepage/linear-algebra-done-wrong">link</a><br>
+<b>ladw</b> - Linear Algebra Done Wrong - <i>Sergei Treil</i> - <a href="https://sites.google.com/a/brown.edu/sergei-treil-homepage/linear-algebra-done-wrong">link</a>
 A nice middle-ground for learning LA through intuitive proofs,
-but an approach through matrices/determinants (like engg. students have to :/).
+but an approach through matrices/determinants, useful especially for engg.
 
-<b>ladr</b> - Linear Algebra Done Right - <i>Sheldon Axler</i> -
-<a href="https://linear.axler.net/">link</a><br>
+<b>ladr</b> - Linear Algebra Done Right - <i>Sheldon Axler</i> - <a href="https://linear.axler.net/">link</a>
 An abstract approach to LA using linear operators on FDVS to simplify proofs.
 More engaging mathematically, but may not cover many applications.
 
-<b>diffyqs</b> - Notes on Differential Equations - <i>Jiří Lebl</i> -
-<a href="https://www.jirka.org/diffyqs/">link</a><br>
+<b>diffyqs</b> - Notes on Differential Equations - <i>Jiří Lebl</i> <a href="https://www.jirka.org/diffyqs/">link</a>
 Explains DEs nicely with sufficient rigour (useful for engg. students).
 
-<br><u><b>COMPUTER ENGG. + COMPUTER SCIENCE</b></u>
+<br><u><b>EECS RESOURCES</b></u>
 
-<b>ee108b</b> - Digital Systems II, Stanford - <i>Christos Kozyrakis</i> -
-<a href="https://web.stanford.edu/class/archive/ee/ee108b/ee108b.1082/handouts/">slides</a><br>
-<b>cs152</b> - Computer Architecture, UC Berkeley - <i>Chris Fletcher</i> -
-<a href="https://inst.eecs.berkeley.edu/~cs152/sp26/">slides</a>
-
+<b>ee108b</b> - Digital Systems II, Stanford - <i>Christos Kozyrakis</i> - <a href="https://web.stanford.edu/class/archive/ee/ee108b/ee108b.1082/handouts/">slides</a>
+<b>cs152</b> - Computer Architecture, UC Berkeley - <i>Chris Fletcher</i> - <a href="https://inst.eecs.berkeley.edu/~cs152/sp26/">slides</a>
+<b>ece301</b> - Signals and Systems, Purdue - <i>Shreyas Sundaram</i> - <a href="https://engineering.purdue.edu/~sundara2/misc/Sundaram_ECE301_Notes.pdf">course notes</a>
 <b>csapp</b> - Computer Systems, A Programmer's Perspective
+<b>ostep</b> - Operating Systems: Three Easy Pieces - <a href="https://pages.cs.wisc.edu/~remzi/OSTEP/">link</a>
 
 <br><u><b>LIBS</b></u>
-<div style="padding-left:30px;">
-<a href="https://musl.libc.org/">musl(1)</a>,
-<a href="https://c9x.me/compile/">qbe(1)</a>
+<a href="https://musl.libc.org/">musl(1)</a>, <a href="https://c9x.me/compile/">qbe(1)</a>
 
 # SEE ALSO
-Open texts - <a href="https://textbooks.aimath.org/textbooks/approved-textbooks/">math(1)</a>,
-<a href="https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-subjects.md">cs(1)</a>
+Open texts - <a href="https://textbooks.aimath.org/textbooks/approved-textbooks/">math(1)</a>, <a href="https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-subjects.md">cs(1)</a>
 
-# res(7) | 2026 | res(7)
+# RES(7) | 2026

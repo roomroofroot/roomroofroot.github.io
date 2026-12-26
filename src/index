@@ -1,4 +1,4 @@
-# home(7) | roomroofroot manual
+# HOME(7) | ROOMROOFROOT MANUAL
 
 # NAME
 <b>roomroofroot</b> - unix and math enthusiast
@@ -12,16 +12,10 @@
 # CONTENT
 Hi! I'm roomroofroot ( expanded to <b>$</b> rm -rf / )
 
-This website hosts some random stuff.<br>
 For some cool stuff that I find useful, see [resources]<br>
-To see my project(s) or dotfiles, see [misc]
-
-The webpages try to resemble manpages (adapted from <a href="https://gyptazy.com">this cool site</a>)<br>
-I generate these pages using an awk script (see [misc])
-
-<b>Note:</b> the text at the top-right corner can be clicked to switch the theme.
+If you've nothing else to do, see [misc]
 
 # SEE ALSO
-<a href="pages/1kb/index.html">1kb(7)</a>
+try to be a member of <a href="https://1kb.club">1kB club</a>, <a href="https://nocss.club">NoCSS club</a>
 
-# home(7) | 2026 | home(7)
+# HOME(7) | 2026
