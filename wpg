@@ -12,7 +12,7 @@ mode == "START" && /^# / {
   for (i in a) gsub(/^[ \t]+|[ \t]+$/, "", a[i])
   t = tolower(a[1])
   sub(/\([^)]*\)$/, "", t)
-  printf "<!doctype html><meta name=viewport content=width=device-width><meta name=color-scheme content=\"dark light\"><link rel=icon href=data:,><title>%s | roomroofroot</title><style>body{font:15px/1.4 monospace}table{width:100%%}td+td{text-align:center}td+td+td{text-align:right}ul{margin:.4em 0 1em 3ch;padding:0}@media(min-width:768px){body{width:70%%;margin:2em auto;font-size:22px}}</style><table><td>%s<td>%s<td>%s</table>", t, a[1], a[2], (a[3] ? a[3] : a[1])
+  printf "<!doctype html><meta name=viewport content=width=device-width><meta name=color-scheme content=dark><link rel=icon href=data:,><title>%s | roomroofroot</title><style>body{font:13px/1.4 monospace;background:#000}a:link{color:#3bc}table{width:100%%}td~td{text-align:right}td+td+td{display:none}ul{margin:.4em 0 1em 3ch;padding:0}@media(min-width:768px){body{width:70%%;margin:2em auto;font-size:22px}td+td{text-align:center}td+td+td{display:table-cell;text-align:right}}</style><table><td>%s<td>%s<td>%s</table>", t, a[1], a[2], (a[3] ? a[3] : a[1])
   mode = "BODY"
   next
 }
@@ -22,7 +22,7 @@ mode == "BODY" && /^# .*\|/ {
   sub(/^# /, "")
   split($0, a, "|")
   for (i in a) gsub(/^[ \t]+|[ \t]+$/, "", a[i])
-  printf "<br><table><td>%s<td>%s<td>%s", a[1], a[2], (a[3] ? a[3] : a[1])
+  printf "<br><table><td>%s<td>%s<td>%s</table>", a[1], a[2], (a[3] ? a[3] : a[1])
   mode = "DONE"
   next
 }
